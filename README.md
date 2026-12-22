@@ -31,7 +31,8 @@ React, Next.js, Leaflet, FastAPI, Google Earth Engine
 | Role | Organization |
 | --- | --- |
 | Director General · 3 years | SHORE-Skwela |
-| Head of Module Design · 1 year | SHORE-Skwela |
+| Head of Module Design · 3 years | SHORE-Skwela |
+| Creatives Head | SHORE-Skwela |
 | Program Operations Staff & Mathematics Tutor | 100 Corp CDO |
 | Founder & Project Head | Project ALAMat |
 
