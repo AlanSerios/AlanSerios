@@ -1,26 +1,32 @@
-![Alan Serios — Software for education and agriculture in Cagayan de Oro, Philippines](./header.png)
+![Alan Serios · Software for education and agriculture · Cagayan de Oro, Philippines](./header.png)
 
-I study Computer Engineering at **USTP** and teach math online to students in Japan. I joined **SHORE-Skwela** as a student preparing for a scholarship exam. Today I lead the program and build tools for our volunteer educators.
+<p align="center">
+  <a href="https://shore-edu.vercel.app">SHORE-Skwela hub</a> &nbsp; · &nbsp;
+  <a href="https://kabaw-landmonitoring.vercel.app">KABAW land map</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/alan-serios-050358322/">LinkedIn</a>
+</p>
 
-## SHORE.edu
+## Hi, I’m Alan.
 
-Our volunteers help 50 to 60 students prepare for scholarship exams each year. I built **SHORE.edu** so they can grade a paper test by taking a photo of the answer sheet, then compare the results with earlier tests. Students still get to practice with pencil and paper.
+I study Computer Engineering at **USTP** in Cagayan de Oro and teach math online to Filipino and non-Filipino students in Japan. I founded **SHORE.edu** and **KABAW** to put what I learn in the classroom to work for volunteer educators and farmers.
 
-[Explore the code](https://github.com/AlanSerios/SHORE.edu) · [Open the SHORE-Skwela hub](https://shore-edu.vercel.app)
+### [SHORE.edu](https://github.com/AlanSerios/SHORE.edu) · Scholarship exam preparation
+
+I first joined SHORE-Skwela as a student hoping to earn a scholarship. Now I lead the program as Director General. Our volunteers help 50 to 60 students prepare for exams each year.
+
+I wanted students to keep practicing on paper without asking volunteers to check every answer by hand. With SHORE.edu, a volunteer can photograph a completed answer sheet, grade it, and compare scores across practice tests.
+
+**Explore the code** &nbsp; [Printable answer sheets](https://github.com/AlanSerios/SHORE.edu/blob/main/backend/scripts/generate_bubble_sheets.py) · [How the 160-question pretest is organized](https://github.com/AlanSerios/SHORE.edu/blob/main/frontend/src/utils/assessmentBlueprint.js)
 
 `React` `JavaScript` `Python` `Flask` `Firebase`
 
-## KABAW
+### KABAW · Weather and land monitoring
 
-I created **KABAW** for farmers who want to see what’s happening around their fields. The project has two parts.
+I built two maps for farmers looking at the same field on different timescales.
 
-| Map | What you can explore | Built with |
-| --- | --- | --- |
-| [Weather](https://github.com/AlanSerios/KABAWv2) | Follow rainfall, wind and typhoon tracks. | React, Vite, Leaflet |
-| [Land monitoring](https://github.com/AlanSerios/kabaw_landmonitoring) | Select a location to inspect vegetation and surface water using Sentinel-2 imagery. | Next.js, FastAPI, Google Earth Engine |
+- **Weather** · Follow rainfall and typhoon tracks as a storm approaches. [Weather repository](https://github.com/AlanSerios/KABAWv2) · [Leaflet map component](https://github.com/AlanSerios/KABAWv2/blob/main/src/components/LiveMapView.jsx)
+- **Land** · Select a location to explore vegetation and surface water over time. [Land repository](https://github.com/AlanSerios/kabaw_landmonitoring) · [Satellite analysis code](https://github.com/AlanSerios/kabaw_landmonitoring/blob/main/backend/main.py)
 
-[Open the land monitoring map](https://kabaw-landmonitoring.vercel.app)
+The land monitor uses Sentinel-2 imagery through Google Earth Engine. In demo mode, it shows simulated readings.
 
----
-
-If you teach, volunteer, or work in agriculture, what’s one task you wish you could spend less time on? [Tell me on LinkedIn](https://www.linkedin.com/in/alan-serios-050358322/).
+`React` `Leaflet` `Next.js` `FastAPI` `Google Earth Engine`
