@@ -1,23 +1,46 @@
-![Alan Serios · Software for education and agriculture · Cagayan de Oro, Philippines](./header.png)
+# Alan Serios
 
-## Hi, I’m Alan.
+Third-year Computer Engineering student at USTP, Cagayan de Oro, Philippines.
 
-I study Computer Engineering at **USTP** in Cagayan de Oro and teach math online to students in Japan. I want the skills I learn in the classroom to serve the communities that shaped me.
+I teach mathematics, lead SHORE-Skwela, and build software for education and agriculture. I want to use what I learn as an engineer to serve communities at the grassroots level.
 
-That starts with **SHORE-Skwela**. I joined as a student preparing for a scholarship exam. Today, I lead the program as Director General and help write the lessons for the next group of students.
+[LinkedIn](https://www.linkedin.com/in/alan-serios-050358322/) · [Repositories](https://github.com/AlanSerios?tab=repositories)
 
-### SHORE.edu
+## Selected projects
 
-Our volunteers work with 50 to 60 students each year. I built **SHORE.edu** so they can grade a paper test from a photo and see which topics need another lesson. My goal is to give them more time to sit beside a student and work through a difficult problem.
+### [SHORE.edu](https://github.com/AlanSerios/SHORE.edu)
 
-[Open the student hub](https://shore-edu.vercel.app) · [View the code](https://github.com/AlanSerios/SHORE.edu)
+**Education · Founder & Creator**
 
-### KABAW
+An academic management platform for SHORE-Skwela. Built for volunteer educators to manage attendance, grade paper-based assessments, and track student learning.
 
-I created **KABAW** to make weather and satellite data easier for local farmers to read. One map shows rainfall and typhoon tracks. The other uses Sentinel-2 imagery to show changes in vegetation and surface water around a field. Both maps can display simulated data in demo mode.
+[Website](https://shore-edu.vercel.app) · React, Python, Flask, Firebase
 
-[Explore the land demo](https://kabaw-landmonitoring.vercel.app) · [Land monitoring code](https://github.com/AlanSerios/kabaw_landmonitoring) · [Weather map code](https://github.com/AlanSerios/KABAWv2)
+### [KABAW](https://github.com/AlanSerios/KABAWv2)
 
----
+**Agriculture · Founder & Creator**
 
-I work mainly with **React** and **Python**. If you’re building tools for community education or agriculture, [let’s connect on LinkedIn](https://www.linkedin.com/in/alan-serios-050358322/).
+Weather and satellite mapping tools for Filipino farmers. KABAW brings together rainfall radar, storm tracks, and satellite-based vegetation and water monitoring. The dashboards include simulated data for demonstrations.
+
+[Weather repository](https://github.com/AlanSerios/KABAWv2) · [Land monitoring](https://kabaw-landmonitoring.vercel.app) · [Land monitoring repository](https://github.com/AlanSerios/kabaw_landmonitoring)
+
+React, Next.js, Leaflet, FastAPI, Google Earth Engine
+
+## Experience
+
+| Role | Organization |
+| --- | --- |
+| Director General · 3 years | SHORE-Skwela |
+| Head of Module Design · 1 year | SHORE-Skwela |
+| Program Operations Staff & Mathematics Tutor | 100 Corp CDO |
+| Founder & Project Head | Project ALAMat |
+
+I first joined SHORE-Skwela as a student preparing for college and scholarship examinations. Today, I help lead the program and support our team of volunteers as they prepare 50–60 aspiring scholars each year.
+
+## Tech stack
+
+**Frontend** · JavaScript, TypeScript, React, Next.js, Tailwind CSS
+
+**Backend** · Python, Flask, FastAPI, Firebase
+
+**Mapping & data** · Leaflet, Google Earth Engine, Sentinel-2
